@@ -29,7 +29,7 @@ NOMBRE_JSON = "indice.json"
 # Lo que NO entra en el índice máquina: el manual del agente, el propio índice
 # (se referenciaría a sí mismo) y las plantillas, que son placeholders (`{{date}}`)
 # y no notas del grafo.
-EXCLUIDAS_DIRS = (".git/", "tools/", "evals/", "dataset/")
+EXCLUIDAS_DIRS = (".git/", ".venv/", ".pytest_cache/", "tools/", "tests/", "evals/", "dataset/")
 EXCLUIDAS_FICHEROS = ("AGENTS.md", "README.md", NOMBRE_MD)
 
 MÁX_RESUMEN = 200

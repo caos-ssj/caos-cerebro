@@ -20,6 +20,7 @@ sys.path.insert(0, str(RAIZ / "tools"))
 import manifiesto  # noqa: E402
 
 CITA_MAX = 40
+AJENAS = {".git", ".venv", ".pytest_cache", "__pycache__"}  # no son del repo
 CAMPOS = ("tipo", "estado", "fecha", "dominio", "resumen")
 CAMPOS_PAR = ("id", "pregunta", "respuesta", "nota", "verificacion")
 ENLACE = re.compile(r"!?\[\[([^\]|#\\]+?)(?:#[^\]|\\]*)?(?:\\?\|[^\]]*)?\]\]")
@@ -52,7 +53,7 @@ def main() -> int:
                 fallos.append(f"{rel}: broken link [[{m.group(1)}]]")
 
     textos = [p for p in RAIZ.rglob("*") if p.is_file() and p.suffix in {".md", ".json", ".jsonl", ".py"}
-              and ".git" not in p.parts and p.name != "revisar.py"]
+              and not set(p.relative_to(RAIZ).parts) & AJENAS and p.name != "revisar.py"]
     for p in textos:
         t = p.read_text(encoding="utf-8")
         for rx, etiqueta in PROHIBIDO:

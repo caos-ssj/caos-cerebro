@@ -4,11 +4,11 @@
 Queries come from `evals/consultas.jsonl`: one per verified pair of the dataset (the pair's question → the note that
 pair cites). The questions were written when each pair was created, not tuned to the search index.
 
-Two ways to rank the notes are compared, and in both the agent opens the top results in order and stops at the right
-one (that is what it reads into its context):
-  · index — `tools/buscar.py` over `indice.json` (one row per note with a one-line summary of the question it answers);
-            the tool loads only the index.
-  · full-text scan — score every note by its whole text; the tool has to load the whole corpus on every question.
+Three ways to rank the notes are compared; in all of them the agent opens the top results in order and stops at the
+right one (that is what it reads into its context):
+  · hybrid (default) — `tools/buscar.py`: BM25 over each note's full text plus the overlap with its summary.
+  · summary index — the same tool in mode «resumen»: only `indice.json`, one row per note with the question it answers.
+  · full-text overlap — shared word roots with each note's whole text, re-reading the corpus on every question.
 
     python3 tools/evaluar.py            # prints the table, writes evals/resultado.json and the README block
     python3 tools/evaluar.py --fallos   # also lists the questions the index misses
@@ -44,68 +44,55 @@ def medir() -> dict:
     tamaño = {r["ruta"]: (RAIZ / r["ruta"]).stat().st_size for r in registros}
     corpus = sum(tamaño.values())
 
-    idx = {"hit1": 0, "hit3": 0, "bytes": 0, "s": 0.0}
-    txt = {"hit1": 0, "hit3": 0, "bytes": 0, "s": 0.0}
-    fallos = []
-    for c in consultas:
-        t0 = time.perf_counter()
-        top = [r["ruta"] for r, _ in buscar.rank(c["pregunta"], buscar.cargar(RAIZ))[:3]]
-        idx["s"] += time.perf_counter() - t0
-        esperada = c["nota"] if c["nota"].endswith(".md") else c["nota"] + ".md"
-        idx["hit1"] += top[:1] == [esperada]
-        idx["hit3"] += esperada in top
-        for ruta in top:  # abre en orden y para al acertar
-            idx["bytes"] += tamaño[ruta]
-            if ruta == esperada:
-                break
-        if esperada not in top:
-            fallos.append({"id": c["id"], "pregunta": c["pregunta"], "esperada": esperada, "top": top})
-        t0 = time.perf_counter()
-        textos_ahora = {r["ruta"]: buscar.raíces((RAIZ / r["ruta"]).read_text(encoding="utf-8")) for r in registros}
-        top_txt = rank_texto_completo(c["pregunta"], textos_ahora)[:3]
-        txt["s"] += time.perf_counter() - t0
-        txt["hit1"] += top_txt[:1] == [esperada]
-        txt["hit3"] += esperada in top_txt
-        for ruta in top_txt:
-            txt["bytes"] += tamaño[ruta]
-            if ruta == esperada:
-                break
+    def texto_completo(q: str) -> list[str]:  # relee el corpus en cada pregunta: es lo que cuesta este método
+        textos = {r["ruta"]: buscar.raíces((RAIZ / r["ruta"]).read_text(encoding="utf-8")) for r in registros}
+        return rank_texto_completo(q, textos)
 
-    n = len(consultas)
-    return {
-        "fecha": datetime.date.today().isoformat(),
-        "consultas": n,
-        "notas": len(registros),
-        "corpus_kb": round(corpus / 1024, 1),
-        "indice_kb": round((RAIZ / buscar.MANIFIESTO).stat().st_size / 1024, 1),
-        "indice": {"hit1": idx["hit1"], "hit3": idx["hit3"],
-                   "kb_por_consulta": round(idx["bytes"] / n / 1024, 1),
-                   "tokens_por_consulta": round(idx["bytes"] / n / 4),
-                   "ms_por_consulta": round(1000 * idx["s"] / n, 1)},
-        "texto_completo": {"hit1": txt["hit1"], "hit3": txt["hit3"],
-                           "kb_por_consulta": round(txt["bytes"] / n / 1024, 1),
-                           "tokens_por_consulta": round(txt["bytes"] / n / 4),
-                           "ms_por_consulta": round(1000 * txt["s"] / n, 1)},
-        "fallos": fallos,
+    métodos = {
+        "hibrido": lambda q: [r["ruta"] for r, _ in buscar.rank(q, registros, "hibrido", RAIZ)],
+        "indice": lambda q: [r["ruta"] for r, _ in buscar.rank(q, registros, "resumen", RAIZ)],
+        "texto_completo": texto_completo,
     }
+    salida = {"fecha": datetime.date.today().isoformat(), "consultas": len(consultas), "notas": len(registros),
+              "corpus_kb": round(corpus / 1024, 1), "indice_kb": round((RAIZ / buscar.MANIFIESTO).stat().st_size / 1024, 1),
+              "modo_por_defecto": buscar.MODO}
+    fallos = []
+    for nombre, ordenar in métodos.items():
+        m = {"hit1": 0, "hit3": 0, "bytes": 0, "s": 0.0}
+        for c in consultas:
+            t0 = time.perf_counter()
+            top = ordenar(c["pregunta"])[:3]
+            m["s"] += time.perf_counter() - t0
+            esperada = c["nota"] if c["nota"].endswith(".md") else c["nota"] + ".md"
+            m["hit1"] += top[:1] == [esperada]
+            m["hit3"] += esperada in top
+            for ruta in top:  # abre en orden y para al acertar
+                m["bytes"] += tamaño[ruta]
+                if ruta == esperada:
+                    break
+            if nombre == buscar.MODO and esperada not in top:
+                fallos.append({"id": c["id"], "pregunta": c["pregunta"], "esperada": esperada, "top": top})
+        n = len(consultas)
+        salida[nombre] = {"hit1": m["hit1"], "hit3": m["hit3"], "kb_por_consulta": round(m["bytes"] / n / 1024, 1),
+                          "tokens_por_consulta": round(m["bytes"] / n / 4), "ms_por_consulta": round(1000 * m["s"] / n, 1)}
+    salida["fallos"] = fallos
+    return salida
 
 
 def tabla(m: dict) -> str:
-    n, i, t = m["consultas"], m["indice"], m["texto_completo"]
+    n = m["consultas"]
     pct = lambda x: f"{x}/{n} ({100 * x / n:.0f} %)"  # noqa: E731
-    return "\n".join([
-        f"Measured {m['fecha']} on {n} questions over {m['notas']} notes ({m['corpus_kb']} kB of Markdown).",
-        "",
-        "| Ranking | Right note first (hit@1) | Right note in top 3 (hit@3) | Agent reads per question | "
-        "Tool loads per question | Time |",
-        "|---|---|---|---|---|---|",
-        f"| Index search (`buscar.py`) | {pct(i['hit1'])} | {pct(i['hit3'])} | "
-        f"{i['kb_por_consulta']} kB (~{i['tokens_por_consulta']:,} tokens) | {m['indice_kb']} kB | "
-        f"{i['ms_por_consulta']} ms |",
-        f"| Full-text scan | {pct(t['hit1'])} | {pct(t['hit3'])} | "
-        f"{t['kb_por_consulta']} kB (~{t['tokens_por_consulta']:,} tokens) | {m['corpus_kb']} kB | "
-        f"{t['ms_por_consulta']} ms |",
-    ])
+    filas = [("hibrido", "**Hybrid: BM25 + summary index** (default)", f"{m['corpus_kb']} kB, once"),
+             ("indice", "Summary index only", f"{m['indice_kb']} kB"),
+             ("texto_completo", "Full-text word overlap", f"{m['corpus_kb']} kB, every question")]
+    líneas = [f"Measured {m['fecha']} on {n} questions over {m['notas']} notes ({m['corpus_kb']} kB of Markdown).", "",
+              "| Ranking | Right note first (hit@1) | Right note in top 3 (hit@3) | Agent reads per question | "
+              "Tool loads | Time per question |", "|---|---|---|---|---|---|"]
+    for clave, nombre, carga in filas:
+        x = m[clave]
+        líneas.append(f"| {nombre} | {pct(x['hit1'])} | {pct(x['hit3'])} | {x['kb_por_consulta']} kB "
+                      f"(~{x['tokens_por_consulta']:,} tokens) | {carga} | {x['ms_por_consulta']} ms |")
+    return "\n".join(líneas)
 
 
 def main() -> int:

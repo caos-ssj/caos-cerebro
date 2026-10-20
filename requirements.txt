@@ -1,0 +1,6 @@
+# Only for the MCP server, the HTTP API and the tests; the search, index and eval use the standard library.
+fastapi==0.156.0
+uvicorn==0.54.0
+mcp==2.3.0
+pytest==9.1.1
+httpx==0.28.1

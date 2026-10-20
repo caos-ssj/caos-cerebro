@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 .producto-cerebro
+.venv/
+.pytest_cache/
