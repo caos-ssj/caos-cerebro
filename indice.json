@@ -1,0 +1,1842 @@
+[
+ {
+  "ruta": "conocimiento/Apuntes/2026-02-10 Fazt - 7 ideas de SaaS que yo construiría en 2026 - Apunte.md",
+  "titulo": "Apunte - Fazt: \"7 ideas de SaaS que yo construiría en 2026\"",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-12",
+  "tags": [
+   "tema/negocios",
+   "tema/pymes",
+   "tema/software"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Fazt.md"
+  ],
+  "relations": [],
+  "resumen": "7 ideas de SaaS de Fazt (inventario, citas, facturación electrónica, creadores, LMS, CRM por nicho, monitoreo). Para CAOS no son SaaS a construir (micro-SaaS en pausa): se leen como mapa de…"
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-07-28 Sam Altman (YC) - Never a Better Time to Do a Startup - Apunte.md",
+  "titulo": "2026-07-28 Sam Altman (YC) — Never a Better Time to Do a Startup",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-09",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/emprendimiento",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "agencia-ia",
+   "stack-ia",
+   "contenido"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-10-09 AI Revolution en Español - Beam, Mistral Large 4 y Vidu Q4 - Apunte.md"
+  ],
+  "relations": [],
+  "resumen": "Altman en Startup School 2026: mejor momento de la historia para emprender porque los agentes comprimen el trabajo, las startups ganan en los cambios tecnológicos y conviene poseer la IA. Incluye el…"
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-08-22 Jim Rohn - Obsesiónate Con Ser Millonario - El Secreto está en Tu Mente - Apunte.md",
+  "titulo": "Apunte - Jim Rohn: \"Obsesiónate Con Ser Millonario: El Secreto está en Tu Mente\" (canal Nueva Esperanza)",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/habitos",
+   "tema/libertad-financiera",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [
+   "mentoria"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "- Vídeo: canal Nueva Esperanza (2.690 suscriptores, 204.251 vistas / 2.828 likes), publicado 22-08-2026, duración 1:40:49. Categoría People & Blogs."
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md",
+  "titulo": "Apunte - Jesus Jauregui: \"Revelo el secreto de los gurús de la IA para ganar dinero\"",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/emprendimiento",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "- Vídeo: canal del autor, publicado 23-09-2026, duración 35:01, poca audiencia (68 vistas / 3 likes en la captura)."
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-10-05 Oliver Rasmussen - Claude + Google Reviews = $12,000 mes - Apunte.md",
+  "titulo": "Apunte - Oliver Rasmussen: \"Claude + Google Reviews = $12,000/month\"",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-06",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md",
+   "conocimiento/Notas/2026-09-27 Facundo Corengia - No Vendas Agentes de IA Vende ESTO Con Pruebas.md"
+  ],
+  "relations": [],
+  "resumen": "Agente de Reseñas de Google (entrada $300/mes + upsells) con prospección por brecha de reseñas vs competidor y venta por demo viva; aplicado al embudo de clínicas (prueba 14 días + módulo…"
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-10-07 HolaMundo - FastAPI + LLM local para APIs - Apunte.md",
+  "titulo": "2026-10-07 HolaMundo — FastAPI + LLM local para APIs",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-10-09",
+  "tags": [
+   "tema/desarrollo",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "stack-ia",
+   "n8n"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Patrón para exponer el cerebro como API: FastAPI + validación Pydantic + routers + cliente httpx async contra un LLM local en /v1/chat/completions. El método encaja; el modelo de 27 B del demo no."
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-10-09 AI Revolution en Español - Beam, Mistral Large 4 y Vidu Q4 - Apunte.md",
+  "titulo": "2026-10-09 AI Revolution en Español — Beam, Mistral Large 4 y Vidu Q4",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-10-09",
+  "tags": [
+   "tema/desarrollo",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "stack-ia",
+   "contenido"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "La frontera open-weight occidental se activa en la misma semana: Beam (Reflection, 501B/23B, Apache 2.0) y Mistral Large 4 (1,05T/~50B, multimodal, seguridad) más el vídeo Vidu Q4. Refuerza el carril…"
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-10-10 Adrián Sáenz - Dame 14 Minutos y Te Doy 1000 Horas De Conocimiento Sobre IA - Apunte.md",
+  "titulo": "Apunte - Adrián Sáenz: \"Dame 14 Minutos y Te Doy 1000 Horas De Conocimiento Sobre IA\"",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-10-10",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-10-05 Oliver Rasmussen - Claude + Google Reviews = $12,000 mes - Apunte.md",
+   "conocimiento/Fuentes/Adrián Sáenz.md"
+  ],
+  "relations": [],
+  "resumen": "Confirmación narrativa del camino: suscripción (Claude Pro) vs API (~8×), una sola IA + Claude para cliente, wrappers que combinan IAs, skills y agentes CLI con acceso al ordenador; respalda los…"
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-10-12 Nicolas Taboada - De SaaS a Agentes de IA, el cambio que viene en 2026 - Apunte.md",
+  "titulo": "Apunte - Nicolas Taboada: \"De SaaS a Agentes de IA: el cambio que viene en 2026\"",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-12",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/software"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-10-05 Oliver Rasmussen - Claude + Google Reviews = $12,000 mes - Apunte.md",
+   "conocimiento/Notas/2026-09-22 Bruno Picinini - Você Não Está Atrasado (Ainda) A 3ª Onda Da IA.md",
+   "conocimiento/Notas/2026-09-27 Facundo Corengia - No Vendas Agentes de IA Vende ESTO Con Pruebas.md"
+  ],
+  "relations": [],
+  "resumen": "Agentes como servicio frente a SaaS: vender el agente que entrega el resultado, con un panel para revisar. Útil para CAOS como criterio de diagnóstico: agente si la tarea es repetitiva, con reglas…"
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-10-12 Ritesh Verma - 10 Claude AI Side Hustles That Can Pay A Full-Time Income (2027) - Apunte.md",
+  "titulo": "Apunte - Ritesh Verma: \"10 Claude AI Side Hustles That Can Pay A Full-Time Income (2027)\"",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-12",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-10-05 Oliver Rasmussen - Claude + Google Reviews = $12,000 mes - Apunte.md",
+   "conocimiento/Notas/2026-08-13 Metics Media - How to Build $10K Websites in Minutes (Claude AI).md",
+   "conocimiento/Notas/2026-09-22 Bruno Picinini - Você Não Está Atrasado (Ainda) A 3ª Onda Da IA.md",
+   "conocimiento/Notas/2026-09-27 Facundo Corengia - No Vendas Agentes de IA Vende ESTO Con Pruebas.md"
+  ],
+  "relations": [],
+  "resumen": "Ranking de 10 «side hustles» con Claude (EN, autor nuevo, autopromoción Skool). Útil solo en 3 tácticas para CAOS: auditoría gratis como gancho, antes/después frente a lo que el negocio ya tiene,…"
+ },
+ {
+  "ruta": "conocimiento/Apuntes/2026-10-13 Adrián Sáenz - La Gente Se Está Haciendo Millonaria Con Higgsfield (Así Lo Hacen) - Apunte.md",
+  "titulo": "Apunte - Adrián Sáenz: \"La Gente Se Está Haciendo Millonaria Con Higgsfield (Así Lo Hacen)\"",
+  "tipo": "apunte",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-13",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "agencia-ia",
+   "contenido"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-10-12 Nicolas Taboada - De SaaS a Agentes de IA, el cambio que viene en 2026 - Apunte.md",
+   "conocimiento/Fuentes/Adrián Sáenz.md",
+   "conocimiento/Notas/2026-09-22 Bruno Picinini - Você Não Está Atrasado (Ainda) A 3ª Onda Da IA.md"
+  ],
+  "relations": [],
+  "resumen": "Idea de negocio del vídeo: una agencia de vídeo con IA (Higgsfield) que vende el clip terminado como resultado. Para CAOS es solo una herramienta de vídeo a evaluar para el contenido de redes, no una…"
+ },
+ {
+  "ruta": "conocimiento/Criterio/Respuestas-Propias-Criterio.md",
+  "titulo": "Respuestas propias — Criterio y conocimiento general",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-26",
+  "tags": [],
+  "aplicado_a": [
+   "mentoria"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "La posición del usuario sobre los mismos temas que abordan los vídeos: trading, ventas, mentalidad y negocios con IA. Las notas traen las reglas de los autores; aquí van las del usuario, que es lo…"
+ },
+ {
+  "ruta": "conocimiento/Fichas/00-Indice-Fichas.md",
+  "titulo": "Índice de Fichas Técnicas",
+  "tipo": "indice",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Fichas/Agentes - System Prompts.md",
+   "conocimiento/Fichas/EasyEffects - Ecualizador Libre.md",
+   "conocimiento/Fichas/JavaScript para n8n.md",
+   "conocimiento/Fichas/MCP.md",
+   "conocimiento/Fichas/Skills de Agentes - Inventario.md",
+   "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+   "conocimiento/Fichas/WeKnora.md",
+   "conocimiento/Fichas/e2e - Testing agentico web.md",
+   "conocimiento/Fichas/n8n.md"
+  ],
+  "relations": [],
+  "resumen": "Saber técnico operativo del perfil Automatizador de IA (n8n, MCP, APIs, herramientas). Separado de `Conocimiento/` (contenido consumido) por su naturaleza: aquí se documenta *cómo funciona y en qué…"
+ },
+ {
+  "ruta": "conocimiento/Fichas/Agentes - System Prompts.md",
+  "titulo": "Ficha — System Prompts de agentes (v1)",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-10-05",
+  "tags": [],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Fichas/Skills de Agentes - Inventario.md"
+  ],
+  "relations": [],
+  "resumen": "System prompts base para los agentes de rol de WeKnora/Herdr (código, redactor, QA), para orquestación multi-agente. Plantillas de partida, no canon."
+ },
+ {
+  "ruta": "conocimiento/Fichas/EasyEffects - Ecualizador Libre.md",
+  "titulo": "EasyEffects — Ecualizador libre para barra de sonido",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-09-23",
+  "tags": [],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Sesión 2026-09-23 · Linux Mint 22.3 (Zena) · PipeWire 1.0.5 + WirePlumber · EasyEffects 7.1.6-1ubuntu0.24.04.1 · Barra de sonido genérica (USB/cable/Bluetooth)."
+ },
+ {
+  "ruta": "conocimiento/Fichas/JavaScript para n8n.md",
+  "titulo": "JavaScript para n8n",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-10-03",
+  "tags": [],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Gap P1 de JavaScript en n8n: 1 workflow real completado con nodos JS + documentación"
+ },
+ {
+  "ruta": "conocimiento/Fichas/MCP.md",
+  "titulo": "Ficha - MCP (Model Context Protocol)",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-09-22",
+  "tags": [],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Ficha técnica del perfil Automatizador de IA. Estado real verificado el 2026-09-29: MCP obsidian ✅, telegram ✅ (dúplex vía `<repo-bridge>`) y weknora ✅ (nuevo, E2E probado); trading pendiente…"
+ },
+ {
+  "ruta": "conocimiento/Fichas/Skills de Agentes - Inventario.md",
+  "titulo": "Ficha — Skills de agentes (inventario)",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-10-13",
+  "tags": [
+   "tema/automatizacion"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Fichas/Agentes - System Prompts.md"
+  ],
+  "relations": [],
+  "resumen": "Las skills que ven Claude Code y opencode: uso medido (snapshot 2026-10-13), las 7 propias de CAOS, los arreglos del día, las pruebas de disparo en opencode y lo que decide el usuario."
+ },
+ {
+  "ruta": "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+  "titulo": "Ficha - Stack gratis para contenido con IA (vídeo corto / Reels)",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-09-28",
+  "tags": [],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Fichas/MCP.md",
+   "conocimiento/Fichas/n8n.md",
+   "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md"
+  ],
+  "relations": [],
+  "resumen": "Ficha técnica del perfil Automatizador de IA. Evaluado en sesión 2026-09-27 al planear Contenido IA - Instagram Reels - Plan. Actualizada 2026-09-28: se comprobó pieza por pieza contra esta máquina y…"
+ },
+ {
+  "ruta": "conocimiento/Fichas/WeKnora.md",
+  "titulo": "Ficha - WeKnora (plataforma RAG + agentes)",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-09-29",
+  "tags": [],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Fichas/MCP.md"
+  ],
+  "relations": [],
+  "resumen": "Ficha técnica del perfil Automatizador de IA. Instalado y en producción local desde 2026-09-28/29: v0.8.2 docker-compose en `~/repos/weknora` (app `:8080`, UI `:8090`). Proyecto: WeKnora - RAG."
+ },
+ {
+  "ruta": "conocimiento/Fichas/e2e - Testing agentico web.md",
+  "titulo": "Ficha - e2e (testing agéntico web)",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-10-12",
+  "tags": [],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Framework E2E agéntico (tester-army, TS, Apache-2.0): probado 2026-10-12 contra clinica-panel local — login + triaje verde, replay 18.2k→2.4k tokens; Ollama local no sirve como driver."
+ },
+ {
+  "ruta": "conocimiento/Fichas/n8n.md",
+  "titulo": "Ficha - n8n (automatización de flujos)",
+  "tipo": "ficha",
+  "estado": "activo",
+  "dominio": "automatizacion",
+  "pilar": "",
+  "fecha": "2026-09-24",
+  "tags": [],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Ficha técnica del perfil Automatizador de IA. Instalado y en producción local desde 2026-09-24: 2.8.4 self-host en `~/repos/caos-stack/n8n-studio` (npm, Node 20, puerto 5678, servicio `n8n.service`).…"
+ },
+ {
+  "ruta": "conocimiento/Fuentes/AIYaiYai.md",
+  "titulo": "AIYaiYai",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-10-08",
+  "tags": [
+   "fuente/canal",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Notas/2026-09-24 AIYaiYai - Manolo Atala y Alex Torrenegra - la burbuja de IA, startups y los errores de 2021.md"
+  ],
+  "relations": [],
+  "resumen": "Canal/podcast de YouTube de Alexander Torrenegra sobre IA y negocios (activo desde julio de 2026). Entrevistas en español con fundadores e inversionistas de LatAm; el episodio indexado es con Manolo…"
+ },
+ {
+  "ruta": "conocimiento/Fuentes/ARTEOLOGOS.md",
+  "titulo": "ARTEOLOGOS",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/canal",
+   "tema/estrategia",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Actitud Millonaria.md",
+  "titulo": "Actitud Millonaria",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/canal",
+   "tema/comunicacion",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Notas/2026-08-13 Bernardo Jurado - El Don de la Palabra - La Única Habilidad que Garantiza que Nunca Serás Pobre (Actitud Millonaria).md"
+  ],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Adrián Sáenz.md",
+  "titulo": "Adrián Sáenz",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/persona",
+   "tema/criptomonedas",
+   "tema/emprendimiento",
+   "tema/finanzas-personales",
+   "tema/ia",
+   "tema/inversion",
+   "tema/trading"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-10-10 Adrián Sáenz - Dame 14 Minutos y Te Doy 1000 Horas De Conocimiento Sobre IA - Apunte.md",
+   "conocimiento/Apuntes/2026-10-13 Adrián Sáenz - La Gente Se Está Haciendo Millonaria Con Higgsfield (Así Lo Hacen) - Apunte.md"
+  ],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Alejavi Rivera.md",
+  "titulo": "Alejavi Rivera",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-10-01",
+  "tags": [
+   "fuente/persona",
+   "tema/agencia-ia",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Notas/2026-10-01 Alejavi Rivera - Parece Aburrido Pero La IA Lo Acede a Hacer MUY Rentable.md"
+  ],
+  "relations": [],
+  "resumen": "Creador de contenido de IA aplicada a negocio en español. Nivel C: su valor para la bóveda es el método de captación que demuestra en directo (auditar → construir el activo → contactar), no ninguna…"
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Bruno Picinini.md",
+  "titulo": "Bruno Picinini",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-10-03",
+  "tags": [
+   "fuente/persona",
+   "tema/agencia-ia",
+   "tema/ia",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Bruno Picinini (Brasil): divulgador de marketing e IA para negocios y fundador de arOS; canal de ~440 K suscriptores (2026-10-03), trayectoria, frases verbatim y sesgos."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Diaga.md",
+  "titulo": "Diaga",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/canal",
+   "tema/emprendimiento",
+   "tema/estrategia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Notas/2026-09-15 Diaga - La Estrategia Empresarial que hizo INTOCABLE a Gustavo Fring.md"
+  ],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Eric Alanis.md",
+  "titulo": "Eric Alanis",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-27",
+  "tags": [
+   "fuente/persona",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md"
+  ],
+  "relations": [],
+  "resumen": "- Perfil declarado: CEO/fundador de '1 de 10 Academia' (`1de10academia`), enseña a generar ingresos con canales de YouTube 'faceless' (automatizados, sin mostrar la cara) usando IA. Se presenta como…"
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Facundo Corengia.md",
+  "titulo": "Facundo Corengia",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-27",
+  "tags": [
+   "fuente/persona",
+   "tema/agencia-ia",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Facundo Corengia: fundador de Basdonax AI, agencia de automatización con IA en Buenos Aires; canal de 29.300 suscriptores (2026-09-27), trayectoria, frases verbatim y sesgos."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Fazt.md",
+  "titulo": "Fazt",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/persona",
+   "tema/automatizacion",
+   "tema/desarrollo",
+   "tema/devops",
+   "tema/educacion",
+   "tema/ia"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-02-10 Fazt - 7 ideas de SaaS que yo construiría en 2026 - Apunte.md"
+  ],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Fernando Miralles.md",
+  "titulo": "Fernando Miralles",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/persona",
+   "tema/comunicacion",
+   "tema/comunicacion",
+   "tema/ia",
+   "tema/ventas"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Investor.gov (SEC).md",
+  "titulo": "Investor.gov — U.S. Securities and Exchange Commission",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-29",
+  "tags": [
+   "fuente/canal"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "- Investor.gov es el portal educativo para inversores de la U.S. Securities and Exchange Commission (SEC)."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Iñaki Arcocha.md",
+  "titulo": "Iñaki Arcocha",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-24",
+  "tags": [
+   "fuente/persona",
+   "tema/finanzas-personales",
+   "tema/inversion",
+   "tema/mentalidad",
+   "tema/paraiso-fiscal"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md"
+  ],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Jordi Llàtzer.md",
+  "titulo": "Jordi Llàtzer",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-27",
+  "tags": [
+   "fuente/persona",
+   "tema/finanzas-personales",
+   "tema/inversion",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [
+   "conocimiento/Notas/2026-08-16 Jordi Llàtzer - Si No Entiendes La Deuda, Nunca Serás Rico.md"
+  ],
+  "relations": [],
+  "resumen": "Divulgador español de inversión y finanzas personales. Canal de YouTube @JordiLlatzerINVERSIÓN, 59.300 suscriptores (snapshot 2026-09-27, yt-dlp). Publica contenido de…"
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Juan Gallego.md",
+  "titulo": "Juan Gallego",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-27",
+  "tags": [
+   "fuente/persona",
+   "tema/ecommerce",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "- Canal: YouTube 'Juan Gallego' (@Juan.Gallego), 288 suscriptores (snapshot yt-dlp 2026-09-27). Canal muy pequeño, sin verificar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Lord Draugr.md",
+  "titulo": "Lord Draugr",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-10-01",
+  "tags": [
+   "fuente/canal",
+   "tema/emprendimiento",
+   "tema/estrategia",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Canal de narrativa de tecnología y negocios en español, tono divulgativo‑sensacionalista (portada, relato con giro, cierre con enlace de patrocinio). No es fuente de cifras: todo dato de esta ficha…"
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Luis Monge Malo.md",
+  "titulo": "Luis Monge Malo",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/persona",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/mentalidad",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Metics Media.md",
+  "titulo": "Metics Media",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/canal",
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/desarrollo",
+   "tema/ia",
+   "tema/ventas"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Migue Baena.md",
+  "titulo": "Migue Baena",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-27",
+  "tags": [
+   "fuente/persona",
+   "tema/automatizacion",
+   "tema/educacion",
+   "tema/ia"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Migue Baena (España): divulgador de IA y automatización («Automatiza con IA y vende tus servicios»); canal de ~205–246 K suscriptores (2026-09), prensa verificada y sesgos."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Néstor Salvador Boichenco.md",
+  "titulo": "Néstor Salvador Boichenco",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/persona",
+   "tema/emprendimiento",
+   "tema/negocios",
+   "tema/pymes",
+   "tema/ventas"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Reservorio de Dopamina Oficial.md",
+  "titulo": "Reservorio de Dopamina Oficial",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-27",
+  "tags": [
+   "fuente/canal",
+   "tema/educacion",
+   "tema/habitos",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Reservorio de Dopamina Oficial: canal pequeño de hábitos y mentalidad (63 suscriptores y 6 vídeos el 2026-09-27); contexto de la marca, sesgos y lo indexado."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Rodolfo Carpintier.md",
+  "titulo": "Rodolfo Carpintier",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/persona",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/inversion",
+   "tema/negocios",
+   "tema/tecnologia"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Ruva IA.md",
+  "titulo": "Ruva IA",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-27",
+  "tags": [
+   "fuente/persona",
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/ia"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Ruva IA (Jorge Ruvalcaba): diseñador y estratega de marca, fundador de Ruva Estudio; enseña IA aplicada a creativos (22.000 suscriptores, 2026-09-27) y tiene la comunidad Design Turbo."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Santiago Muñoz.md",
+  "titulo": "Santiago Muñoz — canal de YouTube",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-10-09",
+  "tags": [
+   "fuente/canal",
+   "tema/automatizacion",
+   "tema/ia"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Canal en español de Santiago Muñoz (@SantiMunozIA), con tutoriales y entrevistas sobre IA y creación de contenido."
+ },
+ {
+  "ruta": "conocimiento/Fuentes/Sergio Fernández.md",
+  "titulo": "Sergio Fernández",
+  "tipo": "fuente",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "",
+  "fecha": "2026-09-25",
+  "tags": [
+   "fuente/persona",
+   "tema/emprendimiento",
+   "tema/libertad-financiera",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Enlaces generados desde el campo `fuente:` y el nombre de cada nota (2026-09-26). Mantener al indexar."
+ },
+ {
+  "ruta": "conocimiento/Notas/2021-06-10 SEC - Investor Bulletin Understanding Margin Accounts.md",
+  "titulo": "SEC — Investor Bulletin: Understanding Margin Accounts",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-29",
+  "tags": [
+   "tema/finanzas-personales",
+   "tema/inversion",
+   "tema/trading"
+  ],
+  "aplicado_a": [
+   "trading"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "“Margin increases your purchasing power, but also exposes you to the potential for larger losses.” — SEC Investor Bulletin, 2021-06-10."
+ },
+ {
+  "ruta": "conocimiento/Notas/2025-05-03 Adrián Sáenz - Esta IA Crea Contenido Diario Para Redes Sociales (100% automático).md",
+  "titulo": "2025-05-03 Adrián Sáenz — Esta IA Crea Contenido Diario Para Redes Sociales (100% automático)",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+   "conocimiento/Fuentes/Adrián Sáenz.md",
+   "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md"
+  ],
+  "relations": [],
+  "resumen": "Tutorial + experimento real: un pipeline de n8n con agentes de IA que genera y publica un vídeo viral tipo POV cada 8 horas en YouTube/TikTok/Instagram sin intervención humana (imagen → vídeo →…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-05-15 ARTEOLOGOS - Como Alejandro Magno conquistó el mundo en 13 años.md",
+  "titulo": "Como Alejandro Magno conquistó el mundo en 13 años — ARTEOLOGOS",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/estrategia",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/ARTEOLOGOS.md",
+   "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+   "conocimiento/Notas/2026-08-13 Metics Media - How to Build $10K Websites in Minutes (Claude AI).md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-09-15 Diaga - La Estrategia Empresarial que hizo INTOCABLE a Gustavo Fring.md"
+  ],
+  "relations": [],
+  "resumen": "- Vídeo: narración divulgativa del canal ARTEOLOGOS (~36,7 K subs, 9 vídeos) sobre la campaña de Alejandro III de Macedonia (336–323 a. C.): Queronea, Gránico, Issos, Egipto/Alejandría, Gaugamela,…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+  "titulo": "Ex-Banquero Suizo: \"Nunca serás millonario si no desarrollas esta mentalidad\"",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-24",
+  "tags": [
+   "tema/finanzas-personales",
+   "tema/inversion",
+   "tema/mentalidad",
+   "tema/negocios",
+   "tema/paraiso-fiscal"
+  ],
+  "aplicado_a": [
+   "mentoria"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Iñaki Arcocha.md"
+  ],
+  "relations": [],
+  "resumen": "- Podcast: *Saber Comunicar*, anfitrión Fernando Miralles (fermiralles.com). Publicado 03-06-2026. La edición iVoox (fuente principal de esta ficha) dura 1:30:40; el vídeo completo alternativo de…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-07-02 Migue Baena - El método MIT para aprender cualquier tema en 90 minutos con NotebookLM.md",
+  "titulo": "2026-07-02 Migue Baena — El método MIT para aprender cualquier tema en 90 minutos con NotebookLM",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/educacion",
+   "tema/ia",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [
+   "stack-ia",
+   "mentoria"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Migue Baena.md",
+   "conocimiento/Notas/2026-08-31 Reservorio de Dopamina - Cómo convertirse en un maestro en cualquier cosa en la vida.md",
+   "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-09-15 Diaga - La Estrategia Empresarial que hizo INTOCABLE a Gustavo Fring.md"
+  ],
+  "relations": [],
+  "resumen": "Un método de estudio con IA construido sobre ciencia del aprendizaje real (recuperación activa, técnica Feynman, repetición espaciada), empaquetado como 5 prompts que convierten un cuaderno de…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-07-08 Juan Gallego - Como Usar Claude para Crear Videos Virales en TikTok.md",
+  "titulo": "2026-07-08 Juan Gallego — Como Usar Claude para Crear Videos Virales en TikTok",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/ecommerce",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md",
+   "conocimiento/Fuentes/Juan Gallego.md"
+  ],
+  "relations": [],
+  "resumen": "Vídeo corto (8:26) de un creador de TikTok Shop afiliados sin trayectoria pública verificable, con 3 usos concretos de Claude que sí son reproducibles y están verificados de forma independiente…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+  "titulo": "El Gurú de los Negocios: 60 Minutos de Oro Puro sobre Emprendimiento, Inversión y Negocio",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/emprendimiento",
+   "tema/finanzas-personales",
+   "tema/ia",
+   "tema/inversion",
+   "tema/mentalidad",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Rodolfo Carpintier.md",
+   "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md"
+  ],
+  "relations": [],
+  "resumen": "Franja de contenido especialmente aplicable al perfil freelance / automatización IA / solopreneur. Todos los timestamps son del transcript real."
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+  "titulo": "Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico — Sergio Fernández (Adrián Sáenz)",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/emprendimiento",
+   "tema/finanzas-personales",
+   "tema/habitos",
+   "tema/ia",
+   "tema/inversion",
+   "tema/libertad-financiera",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [
+   "mentoria"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Adrián Sáenz.md",
+   "conocimiento/Fuentes/Sergio Fernández.md",
+   "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md"
+  ],
+  "relations": [],
+  "resumen": "- Vídeo: podcast del canal de Adrián Sáenz (@adriansaenz) con Sergio Fernández (empresario, inversor y autor de desarrollo personal; fundador de IPP Formación; Madrid, 1978), publicado 09-07-2026,…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-07-16 Ruva IA - Claude ahora PUBLICA por ti - todas tus redes programadas con 1 clic.md",
+  "titulo": "2026-07-16 Ruva IA — Claude ahora PUBLICA por ti: todas tus redes programadas con 1 clic",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+   "conocimiento/Fuentes/Ruva IA.md"
+  ],
+  "relations": [],
+  "resumen": "Demo real y reproducible: un solo mensaje a Claude (con el conector MCP oficial de Metricool ya vinculado) programa un mismo vídeo en Instagram, TikTok y YouTube Shorts con tres copies distintos…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-08-13 Bernardo Jurado - El Don de la Palabra - La Única Habilidad que Garantiza que Nunca Serás Pobre (Actitud Millonaria).md",
+  "titulo": "2026-08-13 Actitud Millonaria × Bernardo Jurado — El Don de la Palabra: La Única Habilidad que Garantiza que Nunca Serás Pobre",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/comunicacion",
+   "tema/mentalidad",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-08-22 Jim Rohn - Obsesiónate Con Ser Millonario - El Secreto está en Tu Mente - Apunte.md",
+   "conocimiento/Fuentes/Actitud Millonaria.md",
+   "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-09-15 Diaga - La Estrategia Empresarial que hizo INTOCABLE a Gustavo Fring.md"
+  ],
+  "relations": [],
+  "resumen": "Episodio del podcast Actitud Millonaria (anfitrión Josue Peña) con Bernardo Jurado ('El Capitán de la Oratoria'). Tesis central: la palabra (oratoria + venta + comunicación) es la única habilidad que…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-08-13 Metics Media - How to Build $10K Websites in Minutes (Claude AI).md",
+  "titulo": "How to Build $10K Websites in Minutes (Claude AI) — Metics Media (Caleb)",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/desarrollo",
+   "tema/ia",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md",
+   "conocimiento/Fuentes/Metics Media.md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md",
+   "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md"
+  ],
+  "relations": [],
+  "resumen": "- Vídeo: tutorial end-to-end del canal Metics Media (presentador Caleb) que enseña a construir un sitio web 'de $10.000' con Claude Code + Higgsfield (MCP) + skill gratuita + Hostinger Connector,…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-08-16 Jordi Llàtzer - Si No Entiendes La Deuda, Nunca Serás Rico.md",
+  "titulo": "2026-08-16 Jordi Llàtzer — Si No Entiendes La Deuda, Nunca Serás Rico",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/finanzas-personales",
+   "tema/inversion",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [
+   "mentoria"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Jordi Llàtzer.md",
+   "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md"
+  ],
+  "relations": [],
+  "resumen": "Tesis central: la deuda no es buena ni mala, es una herramienta de balance. Casi todo gran patrimonio se construyó usando apalancamiento en algún momento; el error no es 'tener deuda', es no…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+  "titulo": "Experto en Ventas #1: Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor — Luis Monge Malo (Fernando Miralles)",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/comunicacion",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/mentalidad",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Fernando Miralles.md",
+   "conocimiento/Fuentes/Luis Monge Malo.md",
+   "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md"
+  ],
+  "relations": [],
+  "resumen": "- Vídeo: primer episodio del formato 'Experto en' del canal de Fernando Miralles (@fermiralles, Campeón de España de Oratoria) con Luis Monge Malo (consultor y formador de ventas B2B, fundador de…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-08-28 Fazt - APM + Node.js - Métricas, transacciones y alertas en tiempo real.md",
+  "titulo": "APM + Node.js: Métricas, transacciones y alertas en tiempo real — Fazt",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/desarrollo",
+   "tema/devops",
+   "tema/ia",
+   "tema/monitoreo",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Fazt.md",
+   "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md"
+  ],
+  "relations": [],
+  "resumen": "- Vídeo: tutorial del canal Fazt (@FaztTech) sobre APM (Application Performance Monitoring) aplicado a un backend Node.js usando ManageEngine Applications Manager (agente + plataforma de monitoreo),…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md",
+  "titulo": "El Entorno de Desarrollo con IA que Nadie te Enseña — Fazt",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/automatizacion",
+   "tema/desarrollo",
+   "tema/devops",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Fazt.md",
+   "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md"
+  ],
+  "relations": [],
+  "resumen": "- Vídeo: tutorial/tesis del canal Fazt (@FaztTech, Jesús Napa, divulgador de programación de Perú) sobre montar un entorno de desarrollo de IA en la nube (VPS) para trabajar con agentes de código…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-08-31 Reservorio de Dopamina - Cómo convertirse en un maestro en cualquier cosa en la vida.md",
+  "titulo": "2026-08-31 Reservorio de Dopamina — Cómo convertirse en un maestro en cualquier cosa en la vida",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/educacion",
+   "tema/habitos",
+   "tema/mentalidad"
+  ],
+  "aplicado_a": [
+   "mentoria"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Reservorio de Dopamina Oficial.md",
+   "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md"
+  ],
+  "relations": [],
+  "resumen": "Vídeo corto (13:52) de un canal en español de 63 suscriptores que traduce/reempaqueta contenido de Reservatório de Dopamina (plataforma brasileña de neurociencia aplicada de Eslen Delanogare,…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md",
+  "titulo": "2026-09-09 Webpositer × Néstor Salvador Boichenco — El Hombre que Salva Negocios",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/emprendimiento",
+   "tema/estrategia",
+   "tema/negocios",
+   "tema/pymes",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Néstor Salvador Boichenco.md",
+   "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md"
+  ],
+  "relations": [],
+  "resumen": "Episodio del El Podcast de Webpositer (entrevistador Luis Villanueva) con Néstor Salvador Boichenco, consultor de pymes con 40 años de experiencia y más de 20 empresas creadas/refundadas. Tesis…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-14 Lord Draugr - La Empresa De Superarmas Con IA De Silicon Valley - Anduril.md",
+  "titulo": "La empresa de superarmas con IA de Silicon Valley (Anduril)",
+  "tipo": "conocimiento",
+  "estado": "aplicado",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-01",
+  "tags": [
+   "tema/emprendimiento",
+   "tema/estrategia",
+   "tema/ia",
+   "tema/negocios",
+   "tema/software"
+  ],
+  "aplicado_a": [
+   "agencia-ia",
+   "n8n",
+   "contenido"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Lord Draugr.md"
+  ],
+  "relations": [],
+  "resumen": "Vídeo narrativo de 29 min del canal Lord Draugr"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md",
+  "titulo": "2026-09-15 Adrián Sáenz — He Probado 14 Negocios IA, Estos 3 Te Harán Rico",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/ecommerce",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/negocios",
+   "tema/software"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md",
+   "conocimiento/Fuentes/Adrián Sáenz.md",
+   "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md"
+  ],
+  "relations": [],
+  "resumen": "Tierlist (S > A > B > F) de 14 modelos de negocio con IA, valorados por el propio Adrián Sáenz por rentabilidad, saturación y longevidad. Conclusión central: los negocios que funcionan son los que…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-15 Diaga - La Estrategia Empresarial que hizo INTOCABLE a Gustavo Fring.md",
+  "titulo": "2026-09-15 Diaga — La Estrategia Empresarial que hizo INTOCABLE a Gustavo Fring",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-25",
+  "tags": [
+   "tema/emprendimiento",
+   "tema/estrategia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md",
+   "conocimiento/Fuentes/Diaga.md",
+   "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md"
+  ],
+  "relations": [],
+  "resumen": "Vídeo del canal Diaga (divulgación de estrategia en formato ficción) que desmonta la estructura de negocio de Gustavo Fring (*Breaking Bad* / *Better Call Saul*) en 7 lecciones empresariales:…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-22 Bruno Picinini - Você Não Está Atrasado (Ainda) A 3ª Onda Da IA.md",
+  "titulo": "2026-09-22 Bruno Picinini — Você Não Está Atrasado (Ainda): A 3ª Onda Da IA",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-03",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/ia",
+   "tema/negocios",
+   "tema/software",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia, upwork"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Bruno Picinini.md",
+   "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md",
+   "conocimiento/Notas/2026-09-27 Facundo Corengia - No Vendas Agentes de IA Vende ESTO Con Pruebas.md"
+  ],
+  "relations": [],
+  "resumen": "Ficha de posicionamiento de negocio con el índice de verificación más alto del corpus hasta hoy: las 8 empresas-ejemplo están verificadas una a una en la web ( webs, rondas y claims coinciden con lo…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md",
+  "titulo": "2026-09-23 Fazt — Mi Stack Real de IA para Programar: Agentes, Imágenes, Cloud y Más",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/automatizacion",
+   "tema/desarrollo",
+   "tema/devops",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Fazt.md",
+   "conocimiento/Notas/2026-08-28 Fazt - APM + Node.js - Métricas, transacciones y alertas en tiempo real.md",
+   "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md"
+  ],
+  "relations": [],
+  "resumen": "Recorrido de 13 herramientas que Fazt usa a diario para desarrollar con IA en 2026, agrupadas en cuatro capas: agentes de código (Claude Code, Codex, OpenCode, Pi), orquestación/asistencia (Herdr,…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-24 AIYaiYai - Manolo Atala y Alex Torrenegra - la burbuja de IA, startups y los errores de 2021.md",
+  "titulo": "Manolo Atala y Alex Torrenegra: la burbuja de IA, startups y los errores de 2021",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-08",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "agencia-ia",
+   "contenido"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/AIYaiYai.md",
+   "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md",
+   "conocimiento/Notas/2026-10-01 Alejavi Rivera - Parece Aburrido Pero La IA Lo Acede a Hacer MUY Rentable.md"
+  ],
+  "relations": [],
+  "resumen": "Entrevista de AIYaiYai (canal de Torrenegra) a Manolo Atala (Fairplay): features vs empresas, Fairplay de 145 a 36 personas y por qué los agentes genéricos serán gratis. Cifra central (37.500…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+  "titulo": "2026-09-26 Adrián Sáenz — He Creado Un Canal De YouTube Solo Con Claude",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-26",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/desarrollo",
+   "tema/devops",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/negocios",
+   "tema/software"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Adrián Sáenz.md",
+   "conocimiento/Notas/2026-08-13 Metics Media - How to Build $10K Websites in Minutes (Claude AI).md",
+   "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md",
+   "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md"
+  ],
+  "relations": [],
+  "resumen": "Demo en producción de una cadena de producción de vídeo automatizada con Claude: un software propio (código público) instalado en un VPS con un solo comando, que encadena guion (Claude) → imágenes…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-27 Eric Alanis - Asi Fue Como Claude + ChatGPT me Dieron 14.000 euros en 90 Dias.md",
+  "titulo": "2026-09-27 Eric Alanis — Así Fue Como Claude + ChatGPT me Dieron 14.000€ en 90 Días",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md",
+   "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+   "conocimiento/Fuentes/Eric Alanis.md",
+   "conocimiento/Notas/2026-07-08 Juan Gallego - Como Usar Claude para Crear Videos Virales en TikTok.md"
+  ],
+  "relations": [],
+  "resumen": "Tutorial técnicamente correcto (research con IA + branding con IA para canales 'faceless' de YouTube) envuelto en un embudo de venta hacia una academia de pago (1 de 10 Academia, en Hotmart) que…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-27 Facundo Corengia - No Vendas Agentes de IA Vende ESTO Con Pruebas.md",
+  "titulo": "2026-09-27 Facundo Corengia — No Vendas \"Agentes de IA\", Vendé ESTO (Con Pruebas)",
+  "tipo": "conocimiento",
+  "estado": "aplicado",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/ia",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Facundo Corengia.md",
+   "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md"
+  ],
+  "relations": [],
+  "resumen": "La ficha de mayor relevancia directa para el perfil de agencia de la bóveda de todo el lote indexado hoy. Tesis central, verificada como coherente con la propia experiencia declarada del autor…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-09-27 Migue Baena - Como usar Claude mejor que el 99 por ciento de la gente.md",
+  "titulo": "2026-09-27 Migue Baena — Cómo usar Claude mejor que el 99% de la gente",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/automatizacion",
+   "tema/desarrollo",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Migue Baena.md",
+   "conocimiento/Notas/2026-07-02 Migue Baena - El método MIT para aprender cualquier tema en 90 minutos con NotebookLM.md",
+   "conocimiento/Notas/2026-07-16 Ruva IA - Claude ahora PUBLICA por ti - todas tus redes programadas con 1 clic.md"
+  ],
+  "relations": [],
+  "resumen": "El tutorial de Claude más completo y directamente aplicable de todo el lote indexado hoy: recorre en 20:51 minutos, con un único negocio ficticio de hilo conductor (un estudio de fotografía), las 8…"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-10-01 Alejavi Rivera - Parece Aburrido Pero La IA Lo Acede a Hacer MUY Rentable.md",
+  "titulo": "Parece aburrido pero... La IA lo acaba de hacer MUY Rentable",
+  "tipo": "conocimiento",
+  "estado": "aplicado",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-10-01",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/emprendimiento",
+   "tema/ia",
+   "tema/negocios",
+   "tema/pymes",
+   "tema/software",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia",
+   "n8n",
+   "contenido"
+  ],
+  "relacionadas": [
+   "conocimiento/Fuentes/Alejavi Rivera.md"
+  ],
+  "relations": [],
+  "resumen": "Vídeo de 27:50 de Alejavi Rivera (publicado"
+ },
+ {
+  "ruta": "conocimiento/Notas/2026-10-01 Santiago Muñoz - 4 millones de vistas en 60 días - edición asistida con IA.md",
+  "titulo": "2026-10-01 Santiago Muñoz — 4 millones de vistas en 60 días: así edita sus videos con IA",
+  "tipo": "conocimiento",
+  "estado": "resumido",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-10-09",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/automatizacion",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "contenido"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Flujo de edición con IA: validar el formato, automatizar pasos repetibles y conservar dirección humana; métricas del invitado no verificadas."
+ },
+ {
+  "ruta": "conocimiento/Sintesis/E1 - Formas de ganar dinero con IA.md",
+  "titulo": "Síntesis E1 — Formas de ganar dinero con IA",
+  "tipo": "conocimiento",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-29",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Composición inicial de 13 pares verificados de cinco notas fuente, ampliada con el par IA-003. El corpus ofrece ejemplos y tesis de autores, no una predicción de ingresos ni una validación de mercado…"
+ },
+ {
+  "ruta": "conocimiento/Sintesis/E2 - Automatizar para no depender de terceros.md",
+  "titulo": "Síntesis E2 — Automatizar para no depender de terceros",
+  "tipo": "conocimiento",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-29",
+  "tags": [
+   "tema/automatizacion",
+   "tema/devops",
+   "tema/ia"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Composición de 29 pares verificados de ocho notas fuente. No propone eliminar proveedores externos: propone conservar control operativo, económico y de recuperación donde la dependencia afectaría el…"
+ },
+ {
+  "ruta": "conocimiento/Sintesis/E3 - Vender sin presionar.md",
+  "titulo": "Síntesis E3 — Vender sin presionar",
+  "tipo": "conocimiento",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-29",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/negocios",
+   "tema/ventas"
+  ],
+  "aplicado_a": [
+   "agencia-ia"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Composición de 26 pares verificados de ocho fuentes. Las técnicas provienen de entrevistas y relatos de sus autores; son marcos de trabajo, no tasas de conversión comprobadas para esta agencia."
+ },
+ {
+  "ruta": "conocimiento/Sintesis/E5 - Habitos que sostienen el sistema.md",
+  "titulo": "Síntesis E5 — Hábitos que sostienen el sistema",
+  "tipo": "conocimiento",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/finanzas-personales",
+   "tema/mentalidad",
+   "tema/trading"
+  ],
+  "aplicado_a": [
+   "portafolio",
+   "perfil-qa",
+   "trading"
+  ],
+  "relacionadas": [
+   "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-09-15 Diaga - La Estrategia Empresarial que hizo INTOCABLE a Gustavo Fring.md"
+  ],
+  "relations": [],
+  "resumen": "Composición inicial de 10 pares verificados de 4 fuentes (TR-006, TR-007, TR-012 · TR-019, TR-020, TR-021, TR-024 · BO-004 · DG-004, DG-005) medida con `qa-cerebro.py` (2026-09-27, 91 verificadas ·…"
+ },
+ {
+  "ruta": "conocimiento/Sintesis/E6 - Cadena de producción con IA coste y control.md",
+  "titulo": "Síntesis E6 — Cadena de producción con IA: coste y control",
+  "tipo": "conocimiento",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "ia",
+  "fecha": "2026-09-29",
+  "tags": [
+   "tema/automatizacion",
+   "tema/devops",
+   "tema/ia",
+   "tema/negocios"
+  ],
+  "aplicado_a": [
+   "stack-ia"
+  ],
+  "relacionadas": [],
+  "relations": [],
+  "resumen": "Composición de 33 pares verificados. La interpretación integra, entre otros, CV-003/004/008/011, MM-003/005/007, FC-001/002/007, MG-001/006 y RV-001/002. Las cifras y promesas comerciales siguen…"
+ },
+ {
+  "ruta": "conocimiento/Sintesis/E7 - Saturación - por qué mueren los negocios.md",
+  "titulo": "Síntesis E7 — Saturación: por qué mueren los negocios",
+  "tipo": "conocimiento",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "negocio",
+  "fecha": "2026-09-27",
+  "tags": [
+   "tema/agencia-ia",
+   "tema/emprendimiento",
+   "tema/negocios",
+   "tema/pymes"
+  ],
+  "aplicado_a": [
+   "agencia-ia",
+   "mentoria"
+  ],
+  "relacionadas": [
+   "conocimiento/Notas/2026-07-02 Migue Baena - El método MIT para aprender cualquier tema en 90 minutos con NotebookLM.md",
+   "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md",
+   "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md",
+   "conocimiento/Notas/2026-09-15 Diaga - La Estrategia Empresarial que hizo INTOCABLE a Gustavo Fring.md",
+   "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md"
+  ],
+  "relations": [],
+  "resumen": "Composición de 15 pares verificados de 4 fuentes (BO-001…BO-007 · DG-001…DG-008 · CV-018, CV-019, CV-025, CV-027) medida con `qa-cerebro.py` (2026-09-27, 91 verificadas · ✅). No es un resumen: es la…"
+ },
+ {
+  "ruta": "conocimiento/Sintesis/E8 - Deuda y apalancamiento como herramienta de patrimonio.md",
+  "titulo": "Síntesis E8 — Deuda y apalancamiento como herramienta de patrimonio",
+  "tipo": "conocimiento",
+  "estado": "activo",
+  "dominio": "conocimiento",
+  "pilar": "mentalidad",
+  "fecha": "2026-09-29",
+  "tags": [
+   "tema/finanzas-personales",
+   "tema/inversion",
+   "tema/mentalidad",
+   "tema/trading"
+  ],
+  "aplicado_a": [
+   "trading"
+  ],
+  "relacionadas": [
+   "conocimiento/Notas/2021-06-10 SEC - Investor Bulletin Understanding Margin Accounts.md"
+  ],
+  "relations": [],
+  "resumen": "El eje suma nueve pares de Jordi Llàtzer y un contrapunto independiente de SEC/Investor.gov. La distribución es asimétrica: el SEC documenta riesgos de margen sobre valores, no evalúa todas las…"
+ }
+]

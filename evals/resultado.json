@@ -1,0 +1,385 @@
+{
+ "fecha": "2026-10-20",
+ "consultas": 188,
+ "notas": 83,
+ "corpus_kb": 601.2,
+ "indice_kb": 64.6,
+ "indice": {
+  "hit1": 95,
+  "hit3": 151,
+  "kb_por_consulta": 17.9,
+  "tokens_por_consulta": 4571,
+  "ms_por_consulta": 4.8
+ },
+ "texto_completo": {
+  "hit1": 126,
+  "hit3": 166,
+  "kb_por_consulta": 20.1,
+  "tokens_por_consulta": 5137,
+  "ms_por_consulta": 83.0
+ },
+ "fallos": [
+  {
+   "id": "VT-004",
+   "pregunta": "¿Cómo se usa la frase «no somos la empresa más adecuada para ti» como filtro de clientes en lugar de como recurso de venta?",
+   "esperada": "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "top": [
+    "conocimiento/Notas/2026-09-14 Lord Draugr - La Empresa De Superarmas Con IA De Silicon Valley - Anduril.md",
+    "conocimiento/Apuntes/2026-10-05 Oliver Rasmussen - Claude + Google Reviews = $12,000 mes - Apunte.md",
+    "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md"
+   ]
+  },
+  {
+   "id": "VT-012",
+   "pregunta": "La nota califica de polarizante la frase «el pobre es el más clasista». ¿Por qué no debe usarse como dato?",
+   "esperada": "conocimiento/Notas/2026-08-18 Fernando Miralles - Experto en Ventas Nº1 - Cómo Vender Cualquier Cosa Sin Presionar ni Parecer un Vendedor (Luis Monge Malo).md",
+   "top": [
+    "conocimiento/Notas/2026-08-13 Bernardo Jurado - El Don de la Palabra - La Única Habilidad que Garantiza que Nunca Serás Pobre (Actitud Millonaria).md",
+    "conocimiento/Fuentes/Fazt.md",
+    "conocimiento/Fuentes/Diaga.md"
+   ]
+  },
+  {
+   "id": "CV-022",
+   "pregunta": "¿Qué canal de venta recomienda Adrián Sáenz para vender webs en su vídeo de los 14 negocios de IA, y por qué descarta los marketplaces?",
+   "esperada": "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md",
+   "top": [
+    "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+    "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+    "conocimiento/Apuntes/2026-10-13 Adrián Sáenz - La Gente Se Está Haciendo Millonaria Con Higgsfield (Así Lo Hacen) - Apunte.md"
+   ]
+  },
+  {
+   "id": "CV-023",
+   "pregunta": "¿Qué usa esta nota como criterio de rechazo en el portafolio propio?",
+   "esperada": "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md",
+   "top": [
+    "conocimiento/Criterio/Respuestas-Propias-Criterio.md",
+    "conocimiento/Fuentes/Fazt.md",
+    "conocimiento/Fuentes/Diaga.md"
+   ]
+  },
+  {
+   "id": "CV-001",
+   "pregunta": "¿Cuánto cobra Amazon Afiliados España por una prueba gratuita de Audible y cómo se verificó?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": [
+    "conocimiento/Fuentes/Migue Baena.md",
+    "conocimiento/Notas/2026-08-13 Metics Media - How to Build $10K Websites in Minutes (Claude AI).md",
+    "conocimiento/Apuntes/2026-10-05 Oliver Rasmussen - Claude + Google Reviews = $12,000 mes - Apunte.md"
+   ]
+  },
+  {
+   "id": "CV-004",
+   "pregunta": "¿Cuál es la diferencia de coste y de trabajo entre generar con clips y con imágenes?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": [
+    "conocimiento/Sintesis/E6 - Cadena de producción con IA coste y control.md",
+    "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md",
+    "conocimiento/Fuentes/Eric Alanis.md"
+   ]
+  },
+  {
+   "id": "CV-008",
+   "pregunta": "¿Cuál es el cuello de botella real de esta cadena y por qué no es el tiempo?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": [
+    "conocimiento/Notas/2026-08-28 Fazt - APM + Node.js - Métricas, transacciones y alertas en tiempo real.md",
+    "conocimiento/Sintesis/E6 - Cadena de producción con IA coste y control.md",
+    "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md"
+   ]
+  },
+  {
+   "id": "CV-009",
+   "pregunta": "¿Qué se puede ajustar con lenguaje natural y sin editar a mano?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": []
+  },
+  {
+   "id": "CV-010",
+   "pregunta": "¿Qué es un «estilo» en esta herramienta y por qué importa?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": [
+    "conocimiento/Sintesis/E8 - Deuda y apalancamiento como herramienta de patrimonio.md",
+    "conocimiento/Notas/2026-08-16 Jordi Llàtzer - Si No Entiendes La Deuda, Nunca Serás Rico.md",
+    "conocimiento/Apuntes/2026-10-13 Adrián Sáenz - La Gente Se Está Haciendo Millonaria Con Higgsfield (Así Lo Hacen) - Apunte.md"
+   ]
+  },
+  {
+   "id": "CV-011",
+   "pregunta": "¿Cómo afecta el ritmo de montaje al coste del vídeo?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": [
+    "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+    "conocimiento/Sintesis/E6 - Cadena de producción con IA coste y control.md",
+    "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md"
+   ]
+  },
+  {
+   "id": "CV-012",
+   "pregunta": "¿Qué idea del chat de soporte del producto se puede reutilizar tal cual en el stack propio?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": [
+    "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+    "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md",
+    "conocimiento/Fichas/n8n.md"
+   ]
+  },
+  {
+   "id": "CV-005",
+   "pregunta": "¿Está verificado el ahorro de 15 veces que supone usar imágenes en lugar de clips?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": [
+    "conocimiento/Notas/2026-07-08 Juan Gallego - Como Usar Claude para Crear Videos Virales en TikTok.md",
+    "conocimiento/Notas/2026-09-27 Migue Baena - Como usar Claude mejor que el 99 por ciento de la gente.md",
+    "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md"
+   ]
+  },
+  {
+   "id": "CV-014",
+   "pregunta": "¿Dónde está la contradicción entre lo que demuestra el vídeo y lo que promociona?",
+   "esperada": "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+   "top": [
+    "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+    "conocimiento/Fuentes/Alejavi Rivera.md",
+    "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md"
+   ]
+  },
+  {
+   "id": "FZ-002",
+   "pregunta": "¿Cómo podría aplicarse a n8n.service y caos-crm.service del stack propio la alerta por umbral de disponibilidad que muestra Fazt en ManageEngine?",
+   "esperada": "conocimiento/Notas/2026-08-28 Fazt - APM + Node.js - Métricas, transacciones y alertas en tiempo real.md",
+   "top": [
+    "conocimiento/Fichas/n8n.md",
+    "conocimiento/Apuntes/2026-02-10 Fazt - 7 ideas de SaaS que yo construiría en 2026 - Apunte.md",
+    "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md"
+   ]
+  },
+  {
+   "id": "FS-003",
+   "pregunta": "¿Por qué el agente Pi que menciona Fazt no trae soporte de MCP, plan mode ni subagentes, y en qué caso concreto lo recomienda?",
+   "esperada": "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md",
+   "top": [
+    "conocimiento/Notas/2026-08-28 Fazt - APM + Node.js - Métricas, transacciones y alertas en tiempo real.md",
+    "conocimiento/Fichas/MCP.md",
+    "conocimiento/Fuentes/Fazt.md"
+   ]
+  },
+  {
+   "id": "FS-004",
+   "pregunta": "¿Cómo funciona la demo de planificación de Fazt con Notion vía MCP, y qué coste de recursos advierte para un entorno multiproyecto?",
+   "esperada": "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md",
+   "top": [
+    "conocimiento/Notas/2026-08-29 Fazt - El Entorno de Desarrollo con IA que Nadie te Enseña.md",
+    "conocimiento/Fichas/MCP.md",
+    "conocimiento/Fichas/00-Indice-Fichas.md"
+   ]
+  },
+  {
+   "id": "FS-005",
+   "pregunta": "¿Qué diferencia hay entre lo que cobra Excalidraw por su MCP con IA según Fazt y lo que la ficha verificó después, y por qué ese matiz importa?",
+   "esperada": "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md",
+   "top": [
+    "conocimiento/Fichas/MCP.md",
+    "conocimiento/Fichas/n8n.md",
+    "conocimiento/Fuentes/Fazt.md"
+   ]
+  },
+  {
+   "id": "AR-005",
+   "pregunta": "¿Por qué la ficha de ARTEOLOGOS conecta la escena de Diógenes (\"apártate, me estás tapando el sol\") con la nota de Sergio Fernández sobre propósito frente a acumulación?",
+   "esperada": "conocimiento/Notas/2026-05-15 ARTEOLOGOS - Como Alejandro Magno conquistó el mundo en 13 años.md",
+   "top": [
+    "conocimiento/Fuentes/Sergio Fernández.md",
+    "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+    "conocimiento/Fuentes/ARTEOLOGOS.md"
+   ]
+  },
+  {
+   "id": "CP-001",
+   "pregunta": "Según Rodolfo Carpintier, ¿por qué \"la idea del millón\" no vale nada, y a quién hay que saber vender primero?",
+   "esperada": "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "top": [
+    "conocimiento/Fuentes/Rodolfo Carpintier.md",
+    "conocimiento/Sintesis/E3 - Vender sin presionar.md",
+    "conocimiento/Notas/2026-10-01 Santiago Muñoz - 4 millones de vistas en 60 días - edición asistida con IA.md"
+   ]
+  },
+  {
+   "id": "CP-002",
+   "pregunta": "Según Rodolfo Carpintier, ¿por qué una empresa de 1-2 personas con IA puede tener más beneficio que otra que factura 20-40 millones de euros?",
+   "esperada": "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "top": [
+    "conocimiento/Fuentes/Rodolfo Carpintier.md",
+    "conocimiento/Notas/2026-09-14 Lord Draugr - La Empresa De Superarmas Con IA De Silicon Valley - Anduril.md",
+    "conocimiento/Notas/2026-10-01 Santiago Muñoz - 4 millones de vistas en 60 días - edición asistida con IA.md"
+   ]
+  },
+  {
+   "id": "CP-003",
+   "pregunta": "¿Qué regla propone Rodolfo Carpintier antes de aceptar dinero de un inversor, y cómo se traduce a elegir un socio o proveedor clave para la agencia?",
+   "esperada": "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "top": [
+    "conocimiento/Fuentes/Rodolfo Carpintier.md",
+    "conocimiento/Sintesis/E1 - Formas de ganar dinero con IA.md",
+    "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md"
+   ]
+  },
+  {
+   "id": "CP-004",
+   "pregunta": "¿Por qué Rodolfo Carpintier prefiere el ROIC sobre el EBITDA como filtro para invertir?",
+   "esperada": "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "top": [
+    "conocimiento/Fuentes/Rodolfo Carpintier.md"
+   ]
+  },
+  {
+   "id": "CP-006",
+   "pregunta": "¿Qué método concreto propone Rodolfo Carpintier para atraer talento senior sin poder pagar el salario de mercado?",
+   "esperada": "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "top": [
+    "conocimiento/Fuentes/Rodolfo Carpintier.md",
+    "conocimiento/Notas/2026-07-02 Migue Baena - El método MIT para aprender cualquier tema en 90 minutos con NotebookLM.md",
+    "conocimiento/Fuentes/Alejavi Rivera.md"
+   ]
+  },
+  {
+   "id": "CP-007",
+   "pregunta": "¿Las cifras autodeclaradas por Rodolfo Carpintier (50 años de trayectoria, 3.000 planes de negocio vistos, más de 10.000 emprendedores) están verificadas con fuente externa en esta ficha?",
+   "esperada": "conocimiento/Notas/2026-07-08 Rodolfo Carpintier - El Gurú de los Negocios (Webpositer).md",
+   "top": [
+    "conocimiento/Fuentes/Rodolfo Carpintier.md",
+    "conocimiento/Fuentes/Lord Draugr.md",
+    "conocimiento/Sintesis/E1 - Formas de ganar dinero con IA.md"
+   ]
+  },
+  {
+   "id": "SF-008",
+   "pregunta": "¿Qué distinción hace Sergio Fernández entre \"ganar dinero\" y \"conservarlo\", y por qué importa tratarlas como dos habilidades separadas?",
+   "esperada": "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+   "top": [
+    "conocimiento/Fuentes/Sergio Fernández.md",
+    "conocimiento/Sintesis/E1 - Formas de ganar dinero con IA.md",
+    "conocimiento/Apuntes/2026-09-23 Jesus Jauregui - El Secreto de los Gurús de la IA - Apunte.md"
+   ]
+  },
+  {
+   "id": "RV-002",
+   "pregunta": "¿Qué condiciona adoptar el flujo de Ruva IA para programar los reels del plan de contenido propio, y qué hay que verificar antes?",
+   "esperada": "conocimiento/Notas/2026-07-16 Ruva IA - Claude ahora PUBLICA por ti - todas tus redes programadas con 1 clic.md",
+   "top": [
+    "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+    "conocimiento/Fuentes/Ruva IA.md",
+    "conocimiento/Notas/2026-09-23 Fazt - Mi Stack Real de IA para Programar - Agentes, Imágenes, Cloud y Más.md"
+   ]
+  },
+  {
+   "id": "RV-004",
+   "pregunta": "¿Es verificable la afirmación de Jorge Ruvalcaba de que publicar por API no penaliza la viralidad?",
+   "esperada": "conocimiento/Notas/2026-07-16 Ruva IA - Claude ahora PUBLICA por ti - todas tus redes programadas con 1 clic.md",
+   "top": [
+    "conocimiento/Fuentes/Ruva IA.md",
+    "conocimiento/Apuntes/2026-10-07 HolaMundo - FastAPI + LLM local para APIs - Apunte.md",
+    "conocimiento/Notas/2026-07-08 Juan Gallego - Como Usar Claude para Crear Videos Virales en TikTok.md"
+   ]
+  },
+  {
+   "id": "RV-005",
+   "pregunta": "¿Qué cubre y qué no cubre el «este video no es patrocinado» que dice Jorge Ruvalcaba al cierre?",
+   "esperada": "conocimiento/Notas/2026-07-16 Ruva IA - Claude ahora PUBLICA por ti - todas tus redes programadas con 1 clic.md",
+   "top": [
+    "conocimiento/Fuentes/Ruva IA.md",
+    "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md",
+    "conocimiento/Fuentes/Lord Draugr.md"
+   ]
+  },
+  {
+   "id": "EA-007",
+   "pregunta": "¿Por qué la mentoría de Facundo Corengia y la de Eric Alanis se auditan de forma tan distinta en la bóveda?",
+   "esperada": "conocimiento/Notas/2026-09-27 Eric Alanis - Asi Fue Como Claude + ChatGPT me Dieron 14.000 euros en 90 Dias.md",
+   "top": [
+    "conocimiento/Fuentes/Eric Alanis.md",
+    "conocimiento/Fuentes/Facundo Corengia.md",
+    "conocimiento/Notas/2026-09-27 Facundo Corengia - No Vendas Agentes de IA Vende ESTO Con Pruebas.md"
+   ]
+  },
+  {
+   "id": "MG-007",
+   "pregunta": "¿Cómo audita la ficha el bloque patrocinado de Hostinger Connector dentro del vídeo de Migue Baena?",
+   "esperada": "conocimiento/Notas/2026-09-27 Migue Baena - Como usar Claude mejor que el 99 por ciento de la gente.md",
+   "top": [
+    "conocimiento/Notas/2026-08-13 Metics Media - How to Build $10K Websites in Minutes (Claude AI).md",
+    "conocimiento/Fuentes/Migue Baena.md",
+    "conocimiento/Fichas/Stack Gratis - Contenido con IA (Video-Reels).md"
+   ]
+  },
+  {
+   "id": "IA-001",
+   "pregunta": "¿Qué afirma Iñaki Arcocha que define a una persona rica, más allá del origen o la suerte?",
+   "esperada": "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "top": [
+    "conocimiento/Fuentes/Iñaki Arcocha.md",
+    "conocimiento/Fuentes/Fazt.md",
+    "conocimiento/Fuentes/Ruva IA.md"
+   ]
+  },
+  {
+   "id": "IA-002",
+   "pregunta": "¿Por qué valora Iñaki el tiempo como un bien escaso y qué decisión recomienda a quien empieza a invertir joven?",
+   "esperada": "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "top": [
+    "conocimiento/Fuentes/Iñaki Arcocha.md",
+    "conocimiento/Notas/2026-08-28 Fazt - APM + Node.js - Métricas, transacciones y alertas en tiempo real.md"
+   ]
+  },
+  {
+   "id": "IA-004",
+   "pregunta": "¿Qué reacción describe Iñaki tras la pérdida de bonos de Credit Suisse, y establece el episodio un plazo de 48 horas?",
+   "esperada": "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "top": [
+    "conocimiento/Fuentes/Iñaki Arcocha.md",
+    "conocimiento/Apuntes/2026-10-10 Adrián Sáenz - Dame 14 Minutos y Te Doy 1000 Horas De Conocimiento Sobre IA - Apunte.md",
+    "conocimiento/Fuentes/AIYaiYai.md"
+   ]
+  },
+  {
+   "id": "IA-005",
+   "pregunta": "¿Qué significa para Iñaki «leer el mercado, no tus gustos» y cómo se aplica al criterio de un proyecto de automatización?",
+   "esperada": "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "top": [
+    "conocimiento/Notas/2026-07-16 Ruva IA - Claude ahora PUBLICA por ti - todas tus redes programadas con 1 clic.md",
+    "conocimiento/Fichas/WeKnora.md",
+    "conocimiento/Fuentes/Migue Baena.md"
+   ]
+  },
+  {
+   "id": "IA-006",
+   "pregunta": "¿Por qué compara Iñaki la disciplina con un músculo y qué práctica pequeña propone entrenar?",
+   "esperada": "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "top": [
+    "conocimiento/Fuentes/Iñaki Arcocha.md",
+    "conocimiento/Sintesis/E2 - Automatizar para no depender de terceros.md"
+   ]
+  },
+  {
+   "id": "IA-007",
+   "pregunta": "¿Qué describe Iñaki como las crisis de los 30, 40 o 50 años y qué función les atribuye?",
+   "esperada": "conocimiento/Notas/2026-06-03 Iñaki Arcocha - Ex-Banquero Suizo y la mentalidad para la riqueza.md",
+   "top": [
+    "conocimiento/Fuentes/Iñaki Arcocha.md",
+    "conocimiento/Notas/2026-05-15 ARTEOLOGOS - Como Alejandro Magno conquistó el mundo en 13 años.md",
+    "conocimiento/Notas/2026-09-09 Néstor Salvador Boichenco - El Hombre que Salva Negocios (Webpositer).md"
+   ]
+  },
+  {
+   "id": "CD-005",
+   "pregunta": "¿Hay conflicto de interés entre que el vídeo de Adrián Sáenz recomiende un plan de hosting concreto y que el propio vídeo demuestre que el sistema pierde dinero?",
+   "esperada": "conocimiento/Notas/2025-05-03 Adrián Sáenz - Esta IA Crea Contenido Diario Para Redes Sociales (100% automático).md",
+   "top": [
+    "conocimiento/Notas/2026-07-09 Adrián Sáenz - Millonario Revela Cómo Escapar Del Sistema y Hacerte Rico (Sergio Fernández).md",
+    "conocimiento/Notas/2026-09-26 Adrián Sáenz - He Creado Un Canal De YouTube Solo Con Claude.md",
+    "conocimiento/Notas/2026-09-15 Adrián Sáenz - He Probado 14 Negocios IA, Estos 3 Te Harán Rico.md"
+   ]
+  }
+ ]
+}
