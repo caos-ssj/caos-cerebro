@@ -1,0 +1,22 @@
+# Same as `make check` + `make eval` + `make test`: index consistency, retrieval evaluation, unit tests.
+stages: [check, test]
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+    - if: $CI_PIPELINE_SOURCE == "web"
+
+check:
+  stage: check
+  image: python:3.12-slim
+  script:
+    - python tools/revisar.py
+    - python tools/evaluar.py
+
+test:
+  stage: test
+  image: python:3.12-slim
+  script:
+    - pip install --quiet -r requirements.txt
+    - python -m pytest -q
