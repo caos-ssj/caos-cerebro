@@ -1,5 +1,5 @@
 {
- "fecha": "2026-10-20",
+ "fecha": "2026-11-10",
  "consultas": 188,
  "notas": 83,
  "corpus_kb": 601.2,
@@ -17,14 +17,14 @@
   "hit3": 151,
   "kb_por_consulta": 17.9,
   "tokens_por_consulta": 4571,
-  "ms_por_consulta": 4.6
+  "ms_por_consulta": 5.2
  },
  "texto_completo": {
   "hit1": 126,
   "hit3": 166,
   "kb_por_consulta": 20.1,
   "tokens_por_consulta": 5137,
-  "ms_por_consulta": 87.5
+  "ms_por_consulta": 92.8
  },
  "fallos": [
   {

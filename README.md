@@ -16,7 +16,7 @@ caos automation studio; this repo is the public product of that brain, without t
    or a gap.
 
 The author runs this on a private vault; the marks started on 2026-11-05 and the notes in this repo do not carry them. The
-retrieval below is measured. Whether the paid review catches the free models' errors is not measured yet: that test is next.
+retrieval below is measured.
 
 ## Why the search exists
 An agent that has to find something in a folder of notes reads files until it finds it, and pays for every file in
