@@ -1,13 +1,24 @@
-# caos-cerebro — a knowledge base your AI agents can search
+# caos-cerebro — shared memory that outlives any AI model
 
-A Spanish-language knowledge base built to be read by AI agents: **83 notes** (technical cards on n8n, MCP, RAG and
+Project memory kept in plain files, outside any model, so an agent or a web chat can pick up the work whichever model
+it runs. This repo is its public knowledge base, in Spanish: **83 notes** (technical cards on n8n, MCP, RAG and
 agent prompts; notes and syntheses on AI businesses, selling and habits, from 25 sources), **199 question → answer
 pairs** with their provenance, and the search tool an agent runs *before* opening any file.
 
 Built by [Brayner Jaime](https://yqx.dnx.mybluehost.me/portfolio) as the working memory of the coding agents of
 caos automation studio; this repo is the public product of that brain, without the workshop around it.
 
-## Why it exists
+## How it is used
+1. **The brain stores** verified knowledge in Markdown, with no dependency on one tool or provider.
+2. **Free models produce volume:** research, experiments and sessions. What they write is saved as a draft,
+   marked with the model that wrote it and `revision: pendiente`.
+3. **A paid model reviews** what was saved, approves or corrects it, and records what was wrong so it can become a rule
+   or a gap.
+
+The author runs this on a private vault; the marks started on 2026-11-05 and the notes in this repo do not carry them. The
+retrieval below is measured. Whether the paid review catches the free models' errors is not measured yet: that test is next.
+
+## Why the search exists
 An agent that has to find something in a folder of notes reads files until it finds it, and pays for every file in
 context. Here every note carries a one-line `resumen:` that says **which question the note answers**.
 `tools/manifiesto.py` turns those summaries into `indice.json`, and `tools/buscar.py` ranks the notes with that index
@@ -29,13 +40,13 @@ Every question of the dataset is asked to the search, and the answer counts only
 back. The table is written by `tools/evaluar.py`; nothing here is typed by hand.
 
 <!-- eval:inicio -->
-Measured 2026-10-20 on 188 questions over 83 notes (601.2 kB of Markdown).
+Measured 2026-11-10 on 188 questions over 83 notes (601.2 kB of Markdown).
 
 | Ranking | Right note first (hit@1) | Right note in top 3 (hit@3) | Agent reads per question | Tool loads | Time per question |
 |---|---|---|---|---|---|
 | **Hybrid: BM25 + summary index** (default) | 167/188 (89 %) | 186/188 (99 %) | 15.1 kB (~3,864 tokens) | 601.2 kB, once | 5.3 ms |
-| Summary index only | 95/188 (51 %) | 151/188 (80 %) | 17.9 kB (~4,571 tokens) | 64.6 kB | 4.6 ms |
-| Full-text word overlap | 126/188 (67 %) | 166/188 (88 %) | 20.1 kB (~5,137 tokens) | 601.2 kB, every question | 87.5 ms |
+| Summary index only | 95/188 (51 %) | 151/188 (80 %) | 17.9 kB (~4,571 tokens) | 64.6 kB | 5.2 ms |
+| Full-text word overlap | 126/188 (67 %) | 166/188 (88 %) | 20.1 kB (~5,137 tokens) | 601.2 kB, every question | 92.8 ms |
 <!-- eval:fin -->
 
 **What it says:** ranking by the one-line summaries alone keeps the tool light, but on these questions it finds the
