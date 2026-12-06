@@ -57,7 +57,9 @@ def main() -> int:
     for p in textos:
         t = p.read_text(encoding="utf-8")
         for rx, etiqueta in PROHIBIDO:
-            if rx.search(t):
+            coincidencias = rx.finditer(t)
+            if any(etiqueta != "e-mail" or m.group().lower() != "braynerssj26@gmail.com"
+                   for m in coincidencias):
                 fallos.append(f"{p.relative_to(RAIZ)}: looks like {etiqueta}")
 
     vistos: set[str] = set()

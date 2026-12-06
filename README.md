@@ -1,4 +1,12 @@
-# caos-cerebro — shared memory that outlives any AI model
+# caos-cerebro · [English](README.md) · [Español](README.es.md)
+
+AI QA & Agent Evaluation Engineer — part of Proyecto CAOS (personal projects and demos, not client deployments).
+
+A public knowledge base with search and MCP access.
+
+## Links
+
+[Portfolio](https://yqx.dnx.mybluehost.me/portfolio/) · [Email](mailto:braynerssj26@gmail.com) · [WhatsApp](https://wa.me/573219253256) · [LinkedIn](https://www.linkedin.com/in/brayner-jaime/) · [GitLab](https://gitlab.com/braynerssj26/caos-cerebro)
 
 Project memory kept in plain files, outside any model, so an agent or a web chat can pick up the work whichever model
 it runs. This repo is its public knowledge base, in Spanish: **83 notes** (technical cards on n8n, MCP, RAG and
@@ -127,3 +135,7 @@ content, so every pair links to the video and the minute instead. Do not edit `c
 ## License
 Code under the [MIT License](LICENSE); the author's knowledge content under [CC BY 4.0](LICENSE-CONTENT.md). Quotes
 from third-party sources remain their authors' and are included only as short, attributed quotations.
+
+---
+
+*Personal project; test data; not a client deployment.*
